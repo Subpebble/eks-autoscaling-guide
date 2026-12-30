@@ -1,5 +1,5 @@
 # karpenter.tf — install Karpenter on EKS and define a cost-aware NodePool.
-# Companion to: eks-autoscaling-guide (README.md, architecture.svg, quiz.md)
+# Companion to: eks-autoscaling-guide (README.md, architecture.svg, autoscaling_sim.py)
 #
 # Assumes: an existing EKS cluster + VPC module outputs.
 # Providers needed: aws, helm, kubectl.
